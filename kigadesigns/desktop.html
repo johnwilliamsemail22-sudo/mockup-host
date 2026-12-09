@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiga Designs — Bespoke Furniture, Ngong Road Nairobi</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'DM Sans',sans-serif;background:#efe6d4;color:#2b2118}
+  .wrap{max-width:1440px;margin:0 auto}
+  /* ---------- HERO ---------- */
+  .hero{min-height:100vh;background:#f6efe3;display:flex;flex-direction:column}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:26px 56px}
+  .logo{font-family:'Fraunces',serif;font-weight:900;font-size:30px;letter-spacing:.5px}
+  .logo em{font-style:normal;color:#b07d2b}
+  .navlinks{display:flex;gap:34px;font-weight:700;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;color:#6d5a43}
+  .cta{background:#2b2118;color:#f6efe3;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none}
+  .cta:hover{background:#b07d2b}
+  .hero-main{flex:1;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:10px 56px 60px}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#8a6a3b}
+  .kicker::before{content:"";width:44px;height:2px;background:#b07d2b}
+  h1{font-family:'Fraunces',serif;font-weight:900;font-size:84px;line-height:1.02;margin:18px 0 20px;letter-spacing:-1px}
+  h1 span{color:#b07d2b;font-style:italic}
+  .sub{font-size:19px;line-height:1.6;color:#5b4c39;max-width:520px}
+  .btnrow{display:flex;gap:16px;margin-top:34px;align-items:center}
+  .btn-wa{background:#1f7a3d;color:#fff;padding:18px 30px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none}
+  .btn-ghost{border:2px solid #2b2118;color:#2b2118;padding:16px 28px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none}
+  .facts{display:flex;gap:44px;margin-top:44px}
+  .fact b{font-family:'Fraunces',serif;font-size:30px;display:block}
+  .fact span{font-size:13px;color:#8a7a63;text-transform:uppercase;letter-spacing:1px}
+  .photo-side{position:relative}
+  .sunburst{position:absolute;inset:-40px 0 auto auto;width:340px;opacity:.9}
+  .photo-frame{position:relative;border-radius:220px 220px 24px 24px;overflow:hidden;border:6px solid #2b2118;box-shadow:18px 18px 0 #d9a521}
+  .photo-frame img{width:100%;height:520px;object-fit:cover;display:block}
+  .badge{position:absolute;bottom:22px;left:-24px;background:#2b2118;color:#f6efe3;padding:14px 20px;border-radius:16px;font-size:14px;line-height:1.4;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+  .badge b{font-size:17px}
+  .marquee{background:#2b2118;color:#f6efe3;overflow:hidden;padding:18px 0}
+  .marquee div{white-space:nowrap;font-family:'Fraunces',serif;font-size:22px;font-weight:600;letter-spacing:2px}
+  .marquee div i{font-style:normal;color:#d9a521;padding:0 18px}
+  /* ---------- SECOND ---------- */
+  .second{background:#efe6d4;padding:90px 56px}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:48px}
+  h2{font-family:'Fraunces',serif;font-weight:900;font-size:56px;letter-spacing:-.5px}
+  .sec-head p{max-width:420px;color:#5b4c39;font-size:17px;line-height:1.6}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .card{background:#fbf7ee;border:2px solid #2b2118;border-radius:22px;overflow:hidden;box-shadow:8px 8px 0 #d9a521}
+  .card img{width:100%;height:230px;object-fit:cover;display:block}
+  .card .body{padding:20px}
+  .card h3{font-family:'Fraunces',serif;font-size:24px;margin-bottom:6px}
+  .card .price{color:#b07d2b;font-weight:700;font-size:17px}
+  .card .tag{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#6b7c3f}
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+  .why div{background:#fff;border-radius:18px;padding:26px;border:1px solid #e3d5ba}
+  .why b{font-family:'Fraunces',serif;font-size:22px;display:block;margin-bottom:8px}
+  .why p{color:#5b4c39;line-height:1.6;font-size:15px}
+  footer{margin-top:64px;background:#2b2118;color:#f6efe3;border-radius:26px;padding:44px 48px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+  footer h3{font-family:'Fraunces',serif;font-size:32px;margin-bottom:6px}
+  footer p{color:#cdbf9f;font-size:15px}
+  footer a{background:#1f7a3d;color:#fff;padding:16px 26px;border-radius:999px;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <nav>
+      <div class="logo">KIGA<em>•</em>DESIGNS</div>
+      <div class="navlinks"><span>Collection</span><span>Craft</span><span>Delivery</span><span>Ngong Road</span></div>
+      <a class="cta" href="https://wa.me/254114999821" target="_blank">WhatsApp 0114 999 821</a>
+    </nav>
+    <div class="hero-main">
+      <div>
+        <span class="kicker">Bespoke furniture — made to order</span>
+        <h1>Furniture with a <span>mid-century soul.</span></h1>
+        <p class="sub">Sofas, dining sets, beds, tables and consoles built by hand in our Ngong Road workshop — designed around your home, delivered across Nairobi.</p>
+        <div class="btnrow">
+          <a class="btn-wa" href="https://wa.me/254114999821" target="_blank">Order on WhatsApp →</a>
+          <a class="btn-ghost" href="#collection">View collection</a>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>37.8K</b><span>Instagram followers</span></div>
+          <div class="fact"><b>Ngong Rd</b><span>Nairobi workshop</span></div>
+          <div class="fact"><b>4 wks</b><span>made-to-order</span></div>
+        </div>
+      </div>
+      <div class="photo-side">
+        <svg class="sunburst" viewBox="0 0 200 200"><g stroke="#b07d2b" stroke-width="3" fill="none"><path d="M100 100 L100 10"/><path d="M100 100 L145 25"/><path d="M100 100 L180 60"/><path d="M100 100 L190 100"/><path d="M100 100 L180 145"/><path d="M100 100 L145 180"/><path d="M100 100 L100 190"/><path d="M100 100 L55 180"/><path d="M100 100 L20 145"/><path d="M100 100 L10 100"/><path d="M100 100 L20 55"/><path d="M100 100 L55 20"/></g><circle cx="100" cy="100" r="16" fill="#d9a521"/></svg>
+        <div class="photo-frame"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1100&auto=format&fit=crop" alt="Mid-century style sofa"></div>
+        <div class="badge"><b>@kigadesigns</b><br>Ngong Road, Nairobi • 0114 999 821</div>
+      </div>
+    </div>
+    <div class="marquee"><div>SOFAS <i>•</i> DINING <i>•</i> BEDS <i>•</i> TABLES <i>•</i> CONSOLES <i>•</i> SHELVES <i>•</i> OFFICE FURNITURE <i>•</i> MADE IN NAIROBI <i>•</i> SOFAS <i>•</i> DINING <i>•</i> BEDS <i>•</i> TABLES <i>•</i></div></div>
+  </section>
+
+  <!-- SECOND -->
+  <section class="second" id="second">
+    <div class="sec-head" id="collection">
+      <h2>The Collection</h2>
+      <p>Every piece is made to order in our Ngong Road workshop. Pick a design, choose your fabric and finish, and we build it for your home.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=700&auto=format&fit=crop" alt="Three-seater sofa"><div class="body"><h3>Three-Seater Sofa</h3><div class="price">KSh 85,000</div><span class="tag">Sofas</span></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?q=80&w=700&auto=format&fit=crop" alt="Dining set"><div class="body"><h3>Six-Seater Dining</h3><div class="price">KSh 120,000</div><span class="tag">Dining</span></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=700&auto=format&fit=crop" alt="Bed"><div class="body"><h3>Five-by-Six Bed</h3><div class="price">KSh 95,000</div><span class="tag">Beds</span></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1533090481720-856c6ea3c1f7?q=80&w=700&auto=format&fit=crop" alt="Console table"><div class="body"><h3>Console Table</h3><div class="price">KSh 45,000</div><span class="tag">Tables &amp; consoles</span></div></div>
+    </div>
+    <div class="why">
+      <div><b>Built to your measurements</b><p>Send your room dimensions on WhatsApp — we size the sofa, dining set or bed to fit your space exactly.</p></div>
+      <div><b>Honest Nairobi timber</b><p>Solid hardwood frames and premium upholstery, finished by hand in our own workshop. No imports, no shortcuts.</p></div>
+      <div><b>Delivery across Nairobi</b><p>Ngong Road pickup or delivery to your door. Pay a deposit to start, balance on delivery.</p></div>
+    </div>
+    <footer>
+      <div><h3>Ready to make yours?</h3><p>Kiga Designs • Ngong Road, Nairobi • 0114 999 821 • @kigadesigns</p></div>
+      <a href="https://wa.me/254114999821" target="_blank">Chat on WhatsApp →</a>
+    </footer>
+  </section>
+
+</div>
+</body>
+</html>
